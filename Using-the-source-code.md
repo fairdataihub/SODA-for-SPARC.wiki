@@ -9,10 +9,9 @@ Either download the zip folder from the GitHub repository or run the following c
 git clone https://github.com/fairdataihub/SODA-for-SPARC.git
 ```
 
-### Installing [C++ development libraries](https://www.npmjs.com/package/node-gyp) and [Emacs](https://www.gnu.org/software/emacs/)
-
-
-I use standard HTML tags, like
+### Installing [C++ development libraries](https://www.npmjs.com/package/node-gyp) <!--- uncomment when adding the validator 
+and [Emacs](https://www.gnu.org/software/emacs/)
+--->
 
 _**Windows**_
 * Download [Visual Studio 2017](https://download.visualstudio.microsoft.com/download/pr/dfb60031-5f2b-4236-a36b-25a0197459bc/789aa74d8838804c37e2d0ea484e5d9a4958bc5cc5d2f6132542f2b637b9c17d/vs_Community.exe), run the executable file
