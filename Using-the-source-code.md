@@ -9,7 +9,8 @@ Either download the zip folder from the GitHub repository or run the following c
 git clone https://github.com/fairdataihub/SODA-for-SPARC.git
 ```
 
-### Installing [C++ development libraries](https://www.npmjs.com/package/node-gyp) <!--- uncomment when adding the validator 
+### Installing [C++ development libraries](https://www.npmjs.com/package/node-gyp) 
+<!--- uncomment when adding the validator 
 and [Emacs](https://www.gnu.org/software/emacs/)
 --->
 
