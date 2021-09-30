@@ -49,6 +49,7 @@ $ conda activate <created env name>
 * Delete 'node_modules' folder and package-lock.json (if present)
 * Run the following commands:
 ```
+// for windows only
 $ npm install -g node-gyp
 $ npm config set python \path\to\python2.exe
 $ npm config set msvs_version 2017
