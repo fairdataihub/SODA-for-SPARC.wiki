@@ -17,7 +17,8 @@ I use standard HTML tags, like
 _**Windows**_
 * Download [Visual Studio 2017](https://download.visualstudio.microsoft.com/download/pr/dfb60031-5f2b-4236-a36b-25a0197459bc/789aa74d8838804c37e2d0ea484e5d9a4958bc5cc5d2f6132542f2b637b9c17d/vs_Community.exe), run the executable file
 * In the installer, select “Desktop development with C++” and check “VC++ 2015.3 v14.00”
-<!---
+
+<!--- uncomment when adding the validator
 * Install [Chocolatey](https://chocolatey.org/install) and [Emacs](https://www.gnu.org/software/emacs/) with the Windows PowerShell in Administrator mode.
 ```
 $ Set-ExecutionPolicy Bypass -Scope Process -Force; [System.Net.ServicePointManager]::SecurityProtocol = [System.Net.ServicePointManager]::SecurityProtocol -bor 3072; iex ((New-Object System.Net.WebClient).DownloadString('https://chocolatey.org/install.ps1'))
