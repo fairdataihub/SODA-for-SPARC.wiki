@@ -72,46 +72,113 @@ All the information that is tracked within SODA is anonymized with privacy in mi
   * Success/Errors with the connection
 * When you create an empty dataset:
   * Success/Errors with the creation
-  * The name of the dataset
+  * The name of the dataset as well as the dataset ID
 * When you rename an existing dataset:
   * Success/Errors with the renaming
-  * The old and new names of the dataset
+  * The dataset's ID as well as the old and new names of the dataset
 * When you upload a local dataset or organize and generate a dataset using SODA:
   * Success/Errors with the upload
   * The name of the dataset
   * The size of the dataset
   * The number of files in the dataset
+  * The number of folders in the dataset 
+  * The point of origin of the dataset
+  * The destination of the dataset
+  * The merge details when uploading onto an existing Pennsieve dataset
+  * The number and name of the metadata files imported
+  * The amount of imported files and/or folders
+  * The amount of folders created in SODA
+  * The point of origin of the imported metadata files
 * When you organize or generate or upload a dataset using SODA:
   * Success/Errors with the upload
-  * The name of the dataset
   * The size of the dataset
   * The number of files in the dataset
+  * The point of origin of the dataset 
+  * The number and name of the metadata files imported
+  * The dataset ID and/or name
   * The destination of the dataset
+  * The merge details when uploading onto an existing Pennsieve dataset
+  * The number and name of the metadata files imported
+  * The point of origin of the imported metadata files
+  * The amount of imported files and/or folders
+  * The amount of folders created in SODA
 * When you make a PI the owner of your dataset:
   * Success/Errors with the change in permission
-  * The name of the dataset
+  * The name and/or ID of the dataset
 * When you modify a user's or team's permissions to your dataset:
   * Success/Errors with the change in permission
-  * The name of the dataset
+  * The name and/or ID of the dataset
 * When you add/edit a dataset's subtitle:
   * Success/Errors with the change in the subtitle
-  * The name of the dataset
+  * Success/Errors with getting the subtitle
+  * The name and/or ID of the dataset
 * When you add/edit a dataset's description:
   * Success/Errors with the change in the description
-  * The name of the dataset
+  * Success/Errors with getting the description
+  * Success/Errors with parsing the description
+  * The name and/or ID of the dataset
 * When you import a banner image from Pennsieve :
   * Success/Errors with the import
-  * The name of the dataset
+  * The name and/or ID of the dataset
 * When you upload a banner image for the dataset:
   * Success/Errors with the upload
-  * The name of the dataset
+  * The name and/or ID of the dataset
   * The file size of the banner image
 * When you assign a license to the dataset:
   * Success/Errors with the assignment
-  * The name of the dataset
+  * Success/Errors with getting the license
+  * The name and/or ID of the dataset
+* When you add/edit a dataset's tags:
+  * Success/Error with the change in tags
+  * Success/Errors with getting the tags
+  * The name and/or ID of the dataset
+* When you change a dataset's curation status:
+  * Success/Errors with the change in status
+  * Success/Errors in getting the dataset status
+  * The name and/or ID of the dataset
 * When you create submission.xlsx metadata file:
   * Success/Errors with the creation
-  * The name of the dataset
+  * Success/Errors with using an existing submission.xlsx file
+  * The point of origin of an existing submission.xlsx file 
+  * The destination of a created submission.xlsx file
+  * The name and/or ID of the dataset
+* When you create dataset_description.xlsx metadata file:
+  * Success/Errors with the creation
+  * Success/Errors with using an existing dataset_description.xlsx file
+  * The point of origin of an existing dataset_description.xlsx file 
+  * The destination of a created dataset_description.xlsx file
+  * The name and/or ID of the dataset
+* When you create subjects.xlsx metadata file:
+  * Success/Errors with the creation
+  * Success/Errors with using an existing subjects.xlsx file
+  * The point of origin of an existing subjects.xlsx file 
+  * The destination of a created subjects.xlsx file
+  * The name and/or ID of the dataset
+* When you create samples.xlsx metadata file:
+  * Success/Errors with the creation
+  * Success/Errors with using an existing samples.xlsx file
+  * The point of origin of an existing samples.xlsx file 
+  * The destination of a created samples.xlsx file
+  * The name and/or ID of the dataset
+* When you create README.xlsx metadata file:
+  * Success/Errors with the creation
+  * Success/Errors with using an existing README.xlsx file
+  * The point of origin of an existing README.xlsx file 
+  * The destination of a created README.xlsx file
+  * The name and/or ID of the dataset
+* When you create CHANGES.xlsx metadata file:
+  * Success/Errors with the creation
+  * Success/Errors with using an existing CHANGES.xlsx file
+  * The point of origin of an existing CHANGES.xlsx file 
+  * The destination of a created CHANGES.xlsx file
+  * The name and/or ID of the dataset
+* When you create manifest files with SODA:
+  * Success/Errors with the creation
+  * Success/Errors with using an existing manifest file
+  * The point of origin of an existing manifest file 
+  * The destination of a created manifest file
+  * The name and/or ID of the dataset
+
 * When you import a Data Deliverable document:
   * Success/Errors with the import process
 * When you create dataset_description.xlsx metadata file:
@@ -120,8 +187,7 @@ All the information that is tracked within SODA is anonymized with privacy in mi
 * When you download a metadata file template:
   * Success/Errors with the download
   * The name of the metadata file
-* When you create manifest files with SODA:
-  * The name of the dataset
+
 * When you share a dataset with the Curation Team:
   * Success/Errors with the submission
   * The name of the dataset
